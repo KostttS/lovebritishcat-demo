@@ -1,0 +1,235 @@
+{
+  "capturedAt": "2026-12-14T17:55:18.613Z",
+  "pages": [
+    {
+      "path": "/",
+      "textBlocks": 26,
+      "uniqueImages": 17,
+      "links": 9,
+      "carouselControls": 2
+    },
+    {
+      "path": "/ourcats",
+      "textBlocks": 73,
+      "uniqueImages": 24,
+      "links": 9,
+      "carouselControls": 12
+    },
+    {
+      "path": "/available-kittens",
+      "textBlocks": 26,
+      "uniqueImages": 43,
+      "links": 9,
+      "carouselControls": 6
+    },
+    {
+      "path": "/about-5",
+      "textBlocks": 2,
+      "uniqueImages": 14,
+      "links": 9,
+      "carouselControls": 1
+    },
+    {
+      "path": "/delivery",
+      "textBlocks": 9,
+      "uniqueImages": 5,
+      "links": 9,
+      "carouselControls": 0
+    },
+    {
+      "path": "/contact",
+      "textBlocks": 9,
+      "uniqueImages": 5,
+      "links": 12,
+      "carouselControls": 0
+    },
+    {
+      "path": "/blog",
+      "textBlocks": 41,
+      "uniqueImages": 27,
+      "links": 34,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/holiday-pet-safety-hidden-dangers-you-shouldn-t-ignore",
+      "textBlocks": 43,
+      "uniqueImages": 6,
+      "links": 12,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/british-shorthair-vs-scottish-straight-what-s-the-difference",
+      "textBlocks": 50,
+      "uniqueImages": 8,
+      "links": 13,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/british-shorthair-cats-the-perfect-golden-and-silver-companions",
+      "textBlocks": 28,
+      "uniqueImages": 7,
+      "links": 13,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/british-longhair-cats-history-personality-and-why-these-beautiful-cats-exist",
+      "textBlocks": 59,
+      "uniqueImages": 7,
+      "links": 13,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/why-do-british-shorthair-cats-have-round-faces",
+      "textBlocks": 78,
+      "uniqueImages": 6,
+      "links": 12,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/why-sleeping-with-a-cat-may-reduce-stress-what-science-says-about-cats-and-human-health",
+      "textBlocks": 54,
+      "uniqueImages": 6,
+      "links": 13,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/how-much-does-a-british-shorthair-and-longhair-kitten-cost-in-the-usa-2025-a-professional-guide-t",
+      "textBlocks": 104,
+      "uniqueImages": 7,
+      "links": 14,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/how-to-prepare-your-home-for-a-new-british-shorthair-bsh-or-british-longhair-blh-kitten",
+      "textBlocks": 36,
+      "uniqueImages": 7,
+      "links": 25,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/british-shorthair-growth-chart-how-big-do-they-get",
+      "textBlocks": 95,
+      "uniqueImages": 7,
+      "links": 12,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/how-smart-are-british-shorthair-and-british-longhair-cats-real-life-stories-from-a-breeder",
+      "textBlocks": 123,
+      "uniqueImages": 12,
+      "links": 14,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/are-british-shorthair-cats-good-for-families-with-kids",
+      "textBlocks": 47,
+      "uniqueImages": 6,
+      "links": 13,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/complete-guide-to-british-shorthair-cats-in-the-usa-personality-price-and-how-to-choose-a-kitten",
+      "textBlocks": 99,
+      "uniqueImages": 6,
+      "links": 12,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/do-indoor-cats-need-microchips",
+      "textBlocks": 69,
+      "uniqueImages": 6,
+      "links": 12,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/essentials-for-your-new-british-kitten",
+      "textBlocks": 43,
+      "uniqueImages": 8,
+      "links": 13,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/7-common-british-shorthair-myths-separating-fact-from-fiction",
+      "textBlocks": 39,
+      "uniqueImages": 7,
+      "links": 20,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/golden-british-shorthair-kittens-why-this-rare-color-is-so-popular-among-cat-lovers",
+      "textBlocks": 45,
+      "uniqueImages": 7,
+      "links": 13,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/british-shorthair-growth-chart-week-by-week-development-with-real-photos",
+      "textBlocks": 118,
+      "uniqueImages": 12,
+      "links": 14,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/golden-vs-silver-british-shorthair-colors-patterns-and-how-to-choose-the-perfect-kitten",
+      "textBlocks": 105,
+      "uniqueImages": 12,
+      "links": 12,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/best-cat-breeds-for-first-time-owners-british-shorthair-british-longhair",
+      "textBlocks": 77,
+      "uniqueImages": 6,
+      "links": 21,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/microchip-for-cats-a-decision-people-regret-only-when-it-s-too-late",
+      "textBlocks": 86,
+      "uniqueImages": 6,
+      "links": 12,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/british-shorthair-one-of-the-calmest-cat-breeds-backed-by-science",
+      "textBlocks": 67,
+      "uniqueImages": 7,
+      "links": 17,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/male-vs-female-british-shorthair-which-is-better",
+      "textBlocks": 71,
+      "uniqueImages": 6,
+      "links": 12,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/raising-the-purrfect-companion-socializing-golden-and-silver-british-kittens-the-right-way",
+      "textBlocks": 23,
+      "uniqueImages": 7,
+      "links": 13,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/british-shorthair-vs-scottish-fold-what-s-the-difference",
+      "textBlocks": 28,
+      "uniqueImages": 7,
+      "links": 18,
+      "carouselControls": 0
+    },
+    {
+      "path": "/post/why-are-golden-british-shorthair-cats-so-popular",
+      "textBlocks": 90,
+      "uniqueImages": 7,
+      "links": 12,
+      "carouselControls": 0
+    }
+  ],
+  "posts": 25,
+  "failures": [],
+  "limitations": [
+    "Rendered public site only; lazy galleries and embedded widgets may omit content; image count includes shared branding; visual parity and image HTTP checks still required.",
+    "Contact submissions remain on Wix."
+  ]
+}
