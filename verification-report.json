@@ -1,0 +1,1001 @@
+{
+  "checkedAt": "2026-12-14T18:11:48.130Z",
+  "source": "https://www.lovebritishcat.com",
+  "target": "https://kosttts.github.io/lovebritishcat-demo/",
+  "pages": [
+    {
+      "source": "/",
+      "target": "index.html",
+      "sourceTextBlocks": 29,
+      "sourceMedia": 11,
+      "targetMedia": 26,
+      "missingTexts": [],
+      "missingImages": [],
+      "missingLinks": [],
+      "desktopOverflow": false
+    },
+    {
+      "source": "/ourcats",
+      "target": "ourcats.html",
+      "sourceTextBlocks": 74,
+      "sourceMedia": 21,
+      "targetMedia": 24,
+      "missingTexts": [],
+      "missingImages": [],
+      "missingLinks": [],
+      "desktopOverflow": false
+    },
+    {
+      "source": "/available-kittens",
+      "target": "kittens.html",
+      "sourceTextBlocks": 25,
+      "sourceMedia": 43,
+      "targetMedia": 41,
+      "missingTexts": [],
+      "missingImages": [
+        "8d6893330740455c96d218258a458aa4.png",
+        "a1b09fe8b7f04378a9fe076748ad4a6a.png"
+      ],
+      "missingLinks": [],
+      "desktopOverflow": false
+    },
+    {
+      "source": "/about-5",
+      "target": "reviews.html",
+      "sourceTextBlocks": 2,
+      "sourceMedia": 8,
+      "targetMedia": 14,
+      "missingTexts": [],
+      "missingImages": [],
+      "missingLinks": [],
+      "desktopOverflow": false
+    },
+    {
+      "source": "/delivery",
+      "target": "delivery.html",
+      "sourceTextBlocks": 9,
+      "sourceMedia": 5,
+      "targetMedia": 5,
+      "missingTexts": [],
+      "missingImages": [],
+      "missingLinks": [],
+      "desktopOverflow": false
+    },
+    {
+      "source": "/contact",
+      "target": "contact.html",
+      "sourceTextBlocks": 7,
+      "sourceMedia": 5,
+      "targetMedia": 5,
+      "missingTexts": [],
+      "missingImages": [],
+      "missingLinks": [],
+      "desktopOverflow": false
+    },
+    {
+      "source": "/blog",
+      "target": "blog.html",
+      "sourceTextBlocks": 9,
+      "sourceMedia": 8,
+      "targetMedia": 29,
+      "missingTexts": [],
+      "missingImages": [],
+      "missingLinks": [],
+      "desktopOverflow": false
+    },
+    {
+      "source": "/post/holiday-pet-safety-hidden-dangers-you-shouldn-t-ignore",
+      "target": "article-holiday-pet-safety-hidden-dangers-you-shouldn-t-ignore.html",
+      "sourceTextBlocks": 43,
+      "sourceMedia": 6,
+      "targetMedia": 6,
+      "missingTexts": [],
+      "missingImages": [],
+      "missingLinks": [],
+      "desktopOverflow": false
+    },
+    {
+      "source": "/post/british-shorthair-vs-scottish-straight-what-s-the-difference",
+      "target": "article-british-shorthair-vs-scottish-straight-what-s-the-difference.html",
+      "sourceTextBlocks": 49,
+      "sourceMedia": 8,
+      "targetMedia": 8,
+      "missingTexts": [],
+      "missingImages": [],
+      "missingLinks": [
+        "https://lovebritishcat.com/"
+      ],
+      "desktopOverflow": false
+    },
+    {
+      "source": "/post/british-shorthair-cats-the-perfect-golden-and-silver-companions",
+      "target": "article-british-shorthair-cats-the-perfect-golden-and-silver-companions.html",
+      "sourceTextBlocks": 27,
+      "sourceMedia": 7,
+      "targetMedia": 7,
+      "missingTexts": [],
+      "missingImages": [],
+      "missingLinks": [
+        "http://www.lovebritishcat.com/"
+      ],
+      "desktopOverflow": false
+    },
+    {
+      "source": "/post/british-longhair-cats-history-personality-and-why-these-beautiful-cats-exist",
+      "target": "article-british-longhair-cats-history-personality-and-why-these-beautiful-cats-exist.html",
+      "sourceTextBlocks": 58,
+      "sourceMedia": 7,
+      "targetMedia": 7,
+      "missingTexts": [],
+      "missingImages": [],
+      "missingLinks": [
+        "http://www.lovebritishcat.com/available-kittens"
+      ],
+      "desktopOverflow": false
+    },
+    {
+      "source": "/post/why-do-british-shorthair-cats-have-round-faces",
+      "target": "article-why-do-british-shorthair-cats-have-round-faces.html",
+      "sourceTextBlocks": 77,
+      "sourceMedia": 6,
+      "targetMedia": 6,
+      "missingTexts": [],
+      "missingImages": [],
+      "missingLinks": [],
+      "desktopOverflow": false
+    },
+    {
+      "source": "/post/why-sleeping-with-a-cat-may-reduce-stress-what-science-says-about-cats-and-human-health",
+      "target": "article-why-sleeping-with-a-cat-may-reduce-stress-what-science-says-about-cats-and-human-health.html",
+      "sourceTextBlocks": 53,
+      "sourceMedia": 6,
+      "targetMedia": 6,
+      "missingTexts": [],
+      "missingImages": [],
+      "missingLinks": [
+        "http://www.lovebritishcat.com/"
+      ],
+      "desktopOverflow": false
+    },
+    {
+      "source": "/post/how-much-does-a-british-shorthair-and-longhair-kitten-cost-in-the-usa-2025-a-professional-guide-t",
+      "target": "article-how-much-does-a-british-shorthair-and-longhair-kitten-cost-in-the-usa-2025-a-professional-guide-t.html",
+      "sourceTextBlocks": 103,
+      "sourceMedia": 7,
+      "targetMedia": 7,
+      "missingTexts": [],
+      "missingImages": [],
+      "missingLinks": [],
+      "desktopOverflow": false
+    },
+    {
+      "source": "/post/how-to-prepare-your-home-for-a-new-british-shorthair-bsh-or-british-longhair-blh-kitten",
+      "target": "article-how-to-prepare-your-home-for-a-new-british-shorthair-bsh-or-british-longhair-blh-kitten.html",
+      "sourceTextBlocks": 35,
+      "sourceMedia": 7,
+      "targetMedia": 7,
+      "missingTexts": [],
+      "missingImages": [],
+      "missingLinks": [
+        "http://www.lovebritishcat.com/"
+      ],
+      "desktopOverflow": false
+    },
+    {
+      "source": "/post/british-shorthair-growth-chart-how-big-do-they-get",
+      "target": "article-british-shorthair-growth-chart-how-big-do-they-get.html",
+      "sourceTextBlocks": 94,
+      "sourceMedia": 7,
+      "targetMedia": 7,
+      "missingTexts": [],
+      "missingImages": [],
+      "missingLinks": [],
+      "desktopOverflow": false
+    },
+    {
+      "source": "/post/how-smart-are-british-shorthair-and-british-longhair-cats-real-life-stories-from-a-breeder",
+      "target": "article-how-smart-are-british-shorthair-and-british-longhair-cats-real-life-stories-from-a-breeder.html",
+      "sourceTextBlocks": 123,
+      "sourceMedia": 12,
+      "targetMedia": 12,
+      "missingTexts": [],
+      "missingImages": [],
+      "missingLinks": [
+        "http://www.lovebritishcat.com/",
+        "https://lovebritishcat.com/"
+      ],
+      "desktopOverflow": false
+    },
+    {
+      "source": "/post/are-british-shorthair-cats-good-for-families-with-kids",
+      "target": "article-are-british-shorthair-cats-good-for-families-with-kids.html",
+      "sourceTextBlocks": 45,
+      "sourceMedia": 6,
+      "targetMedia": 6,
+      "missingTexts": [],
+      "missingImages": [],
+      "missingLinks": [
+        "http://www.lovebritishcat.com/"
+      ],
+      "desktopOverflow": false
+    },
+    {
+      "source": "/post/complete-guide-to-british-shorthair-cats-in-the-usa-personality-price-and-how-to-choose-a-kitten",
+      "target": "article-complete-guide-to-british-shorthair-cats-in-the-usa-personality-price-and-how-to-choose-a-kitten.html",
+      "sourceTextBlocks": 98,
+      "sourceMedia": 6,
+      "targetMedia": 6,
+      "missingTexts": [],
+      "missingImages": [],
+      "missingLinks": [],
+      "desktopOverflow": false
+    },
+    {
+      "source": "/post/do-indoor-cats-need-microchips",
+      "target": "article-do-indoor-cats-need-microchips.html",
+      "sourceTextBlocks": 68,
+      "sourceMedia": 6,
+      "targetMedia": 6,
+      "missingTexts": [],
+      "missingImages": [],
+      "missingLinks": [],
+      "desktopOverflow": false
+    },
+    {
+      "source": "/post/essentials-for-your-new-british-kitten",
+      "target": "article-essentials-for-your-new-british-kitten.html",
+      "error": "HTTP 429"
+    },
+    {
+      "source": "/post/7-common-british-shorthair-myths-separating-fact-from-fiction",
+      "target": "article-7-common-british-shorthair-myths-separating-fact-from-fiction.html",
+      "error": "HTTP 429"
+    },
+    {
+      "source": "/post/golden-british-shorthair-kittens-why-this-rare-color-is-so-popular-among-cat-lovers",
+      "target": "article-golden-british-shorthair-kittens-why-this-rare-color-is-so-popular-among-cat-lovers.html",
+      "error": "HTTP 429"
+    },
+    {
+      "source": "/post/british-shorthair-growth-chart-week-by-week-development-with-real-photos",
+      "target": "article-british-shorthair-growth-chart-week-by-week-development-with-real-photos.html",
+      "error": "HTTP 429"
+    },
+    {
+      "source": "/post/golden-vs-silver-british-shorthair-colors-patterns-and-how-to-choose-the-perfect-kitten",
+      "target": "article-golden-vs-silver-british-shorthair-colors-patterns-and-how-to-choose-the-perfect-kitten.html",
+      "error": "HTTP 429"
+    },
+    {
+      "source": "/post/best-cat-breeds-for-first-time-owners-british-shorthair-british-longhair",
+      "target": "article-best-cat-breeds-for-first-time-owners-british-shorthair-british-longhair.html",
+      "error": "HTTP 429"
+    },
+    {
+      "source": "/post/microchip-for-cats-a-decision-people-regret-only-when-it-s-too-late",
+      "target": "article-microchip-for-cats-a-decision-people-regret-only-when-it-s-too-late.html",
+      "error": "HTTP 429"
+    },
+    {
+      "source": "/post/british-shorthair-one-of-the-calmest-cat-breeds-backed-by-science",
+      "target": "article-british-shorthair-one-of-the-calmest-cat-breeds-backed-by-science.html",
+      "error": "HTTP 429"
+    },
+    {
+      "source": "/post/male-vs-female-british-shorthair-which-is-better",
+      "target": "article-male-vs-female-british-shorthair-which-is-better.html",
+      "error": "HTTP 429"
+    },
+    {
+      "source": "/post/raising-the-purrfect-companion-socializing-golden-and-silver-british-kittens-the-right-way",
+      "target": "article-raising-the-purrfect-companion-socializing-golden-and-silver-british-kittens-the-right-way.html",
+      "error": "HTTP 429"
+    },
+    {
+      "source": "/post/british-shorthair-vs-scottish-fold-what-s-the-difference",
+      "target": "article-british-shorthair-vs-scottish-fold-what-s-the-difference.html",
+      "error": "HTTP 429"
+    },
+    {
+      "source": "/post/why-are-golden-british-shorthair-cats-so-popular",
+      "target": "article-why-are-golden-british-shorthair-cats-so-popular.html",
+      "error": "HTTP 429"
+    }
+  ],
+  "profiles": [
+    {
+      "name": "lux",
+      "expected": 4,
+      "count": 4,
+      "carouselWorks": true,
+      "http": 200,
+      "mobileOverflow": false
+    },
+    {
+      "name": "christopher",
+      "expected": 4,
+      "count": 4,
+      "carouselWorks": true,
+      "http": 200,
+      "mobileOverflow": false
+    },
+    {
+      "name": "xelene",
+      "expected": 3,
+      "count": 3,
+      "carouselWorks": true,
+      "http": 200,
+      "mobileOverflow": false
+    },
+    {
+      "name": "leia",
+      "expected": 4,
+      "count": 4,
+      "carouselWorks": true,
+      "http": 200,
+      "mobileOverflow": false
+    },
+    {
+      "name": "taiga",
+      "expected": 3,
+      "count": 3,
+      "carouselWorks": true,
+      "http": 200,
+      "mobileOverflow": false
+    },
+    {
+      "name": "zuri",
+      "expected": 3,
+      "count": 3,
+      "carouselWorks": true,
+      "http": 200,
+      "mobileOverflow": false
+    }
+  ],
+  "uniqueImagesChecked": 121,
+  "uniqueInternalLinksChecked": 38,
+  "brokenImages": [
+    {
+      "url": "https://static.wixstatic.com/media/e83355_83dca97c01a6460a82699c59f59b6514~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_fd30c72dd814468a958a61393de51765~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_5d3b9fba196a4dec9ef352ae1149b871~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_7f0d06b8cba24e49bb32dd04540cf161~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_897a4143821a4338a0f33a5a3b6179db~mv2.png",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_b31b8c9e99f7468088150e32829c333b~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_a03d8f609c694d58b1d51d1e49fafeba~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_2c6ea73155a84d6dbda8d59fdad4f7e3~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_501832bf16bc4ea598833b8e1d6bfc44~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_e7b06ca90a7c45d0be50debcfd2db4b0~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_7204068eb1fb43a9a0d8de22cb59a43c~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_44cd1dbb12fc441aacf0915ce376a2ef~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_bd1d0d2f94ae4f5fa708821a1b693256~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_440f548d311e489e905d35e06b6ca568~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_5542806c71d84d38be5d3b985f257c7c~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_c3761a3776c44d4ba468dd70226102c8~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_f45855f09cea43f8ac998a22571ad71f~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_5a0d0eec9cd84b2b9081099906878683~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_86611dc288d74b5db062c7fa774ca4f1~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_0e156deecd744a698d27b254e6266424~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_f173b04e7e2f40069599d39b7168e2e5~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_4c85652946974d798ba0148b13a9ced2~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_74c4dbf26ae0451ba9a44be0a855bed7~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_02bacc4fef75484db88d8963528a8477~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/8d6893330740455c96d218258a458aa4.png",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/a1b09fe8b7f04378a9fe076748ad4a6a.png",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_6cb708f503e1427c911056ea198e70ec~mv2.png",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_e5cd971166e546a5a41674268cb1abc5~mv2.png",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_a988afef38e3418fb9ce8b79d3a52570~mv2.png",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_b49d96b49c2b4acfa858b1a21868b3d9~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_fd45cc518652435f9e4f7f177fad3c72~mv2.png",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_052534c7788f4039a76398bad3525b96~mv2.png",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_83997074d867498eb208f313300d7d9b~mv2.png",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_1fe24452899e4af592a9d3ee57ae865a~mv2.png",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_822986b1bb4f44d3a755712330d48d6e~mv2.png",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_31b7496f539549979b0534d6041f985f~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_d27c43af92c848909a53cb7b8c17171e~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_ef284338aabc4b1d86ee26602eb3a7c1~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_4673f699c4484bdcb7cafe3c884b8f4b~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_906a1c75f31f4e9196d01bf72334f7f8~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_3a01fb22d1eb45b28cb5f109b21ad65f~mv2.png",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_ef120670867f41b59a3cf41cb404f56f~mv2.png",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_9ddeec8c0d6f4580b4c0aac041848935~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_b1bb290ddcba424c8b23d38747ae420b~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_6786652577bb499d93382dcf12367979~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_d9ab79d0e28a46b896915e10486530e5~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_9c11fe99cacd4cd4a1e1188a671f112b~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_b45d96e44d2347cda60a7f4dcf2d8900~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_4f2c270818ef4a3b832228d74cb460cf~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_4bce312da9a44c8c939e9d7ca8e0b723~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_036e99cada7b4a2486d530bda0b55a95~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_61a66aac5daf44168194aa2c62d435a3~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_17b60fbfb53543709c4b72a2a6567793~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_d16661ffd55c4cf3bbbe58393c637873~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_cb548ac536a842edbfe842d798005b19~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_7db34458633a4f61a8a73e3a78578808~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_14e08a2aca7745bbbb4b372db753fa48~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_f09325b42ea14fcf9cbb5efe7efc90b1~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_f458942fb6584302b1e934ec99fdb4ed~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_9113f2ddb846409e86416651c8358439~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_88bde8ea9be842df9428963620fbe462~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_9c449ee642f54f6d97ee199b1ca3a1b9~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_fec7b32a44264b89950d6d5ff95f81ee~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_18175e87f56741b599b2201ad72f9dd0~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_c9110a3b045e49519459300b154a3611~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_775d418dfb4640e2964c3c4e62dfe4cb~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_78e56578cee74deea1825b498f8549dc~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_334e065c4d2a489c96e4610d9749d3c6~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_c77e44a9b3c942dcacd43d274c64340b~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_b99e1351fcef4eeba1b2b9f7745c72a9~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_20d65da262724d47878335101b5aba6f~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_db3ef632dd7f46049575aaa07d2330ad~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_af4db164e98c48d5a256b09c78f8e713~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_aca221c45a5a400cb3bd31068b31e223~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_a09461d9b9b944db90bcd92d300317f6~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_65ca0a390333433ca5bf0ad594476730~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_dd9ab6946a0242478f97eb37e540bb3e~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_ec1ee49e002d46e0b87fbb1815053b83~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_30964335591a4a88b64f98be9bea3c4d~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_35d4c62740aa4cc2b4a70f32d39115d9~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_89bc8bd48b3343b9a42b89983d71eb2a~mv2.png",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_42ff4b48e4fa4f02a7476f4f8aeed9cc~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_3e9d40b631074b148dbe0e6a5f2c5937~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_322a07d751c54df39a1be2ac83419158~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_589b673237724ae0927439367bb7008e~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_c36ac8170c974697b03bb06a77ed8f82~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_691f481e474040979a338c97bfefa7e7~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_bce6c83a344548f098257424a4b0449c~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/11062b_1db239e728f641c3a3be5b7ca708f239~mv2.png",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/11062b_55e4be1e75564866b6c28290f9a9d271~mv2.png",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_5a3ba481da2b4653a18ee2ffd643fc01~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_e479a43199334272ac9343bb971e9c6e~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_b0472f10949f46ccbcb5eb641d983a8d~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_ebde8a20998047ab9f536b2f34a4fc2c~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_af51a199fb2c4435bc7471da416237fc~mv2.png",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_be81e4d1dbe34f0f9b75552a9a8904fc~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_ebd106561174496fa71a34836cac77af~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_8a400fa565ae4797b2c367275b15f138~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_19f2c4eb49f149c1bb0cfc27da33f481~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_186e61ac5ebc4560bd8bbf687a5894e2~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_a4f00b358dcc49029028366919b20bc6~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_cc09a3d295a245b0abd2e2b307a3c7f2~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_3b29d4d64bfa42a2a8f97a025c32e4f2~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_5fab6b8776d6459a90971dbb7988e42a~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_c644d7aba5c84613826a8d97303660bb~mv2.png",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_6bc899794c7b42d285ede951904dfae9~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_ed9c080cddb64316ac7f46d2e42ed8d7~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_8ebfbfbd341f43528eaebb62949f6687~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_ee077e9788084d6394e215558bfdeed5~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_eabd868d034b4b73b7923fe6c08baec4~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_2b1cce55b52048559ffd6b0a09e671a6~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_96c3e9c8886d4c309a34acaa3678cd72~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_fea6e7ab3bf44cd99e0d268dd430db05%7Emv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_ecdda9fefc5d4233bd2890f11c2827dc~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_8094ba518cd04305a40db68d5c7bd555~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_2f7512e56b28401884c04ee98cfdb0fe~mv2.jpg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_a80f7a223c774e71bc8a1a6009d29b4b~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_0bbe254e39184c95a48ed22c5ad8bf58~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_605af22c58f24627aa185edfc0579896~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_f8cf0fdeafd94df4b244b04ff16f207a~mv2.png",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/e83355_8132c6e3fd7941928a04a923d54ec559~mv2.jpeg",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    }
+  ],
+  "brokenLinks": [
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/index.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/ourcats.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/kittens.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/reviews.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/delivery.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/blog.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/contact.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/cat-lux.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/cat-christopher.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/cat-xelene.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/cat-leia.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/cat-taiga.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/cat-zuri.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-holiday-pet-safety-hidden-dangers-you-shouldn-t-ignore.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-british-shorthair-vs-scottish-straight-what-s-the-difference.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-british-shorthair-cats-the-perfect-golden-and-silver-companions.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-british-longhair-cats-history-personality-and-why-these-beautiful-cats-exist.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-why-do-british-shorthair-cats-have-round-faces.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-why-sleeping-with-a-cat-may-reduce-stress-what-science-says-about-cats-and-human-health.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-how-much-does-a-british-shorthair-and-longhair-kitten-cost-in-the-usa-2025-a-professional-guide-t.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-how-to-prepare-your-home-for-a-new-british-shorthair-bsh-or-british-longhair-blh-kitten.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-british-shorthair-growth-chart-how-big-do-they-get.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-how-smart-are-british-shorthair-and-british-longhair-cats-real-life-stories-from-a-breeder.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-are-british-shorthair-cats-good-for-families-with-kids.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-complete-guide-to-british-shorthair-cats-in-the-usa-personality-price-and-how-to-choose-a-kitten.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-do-indoor-cats-need-microchips.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-essentials-for-your-new-british-kitten.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-7-common-british-shorthair-myths-separating-fact-from-fiction.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-golden-british-shorthair-kittens-why-this-rare-color-is-so-popular-among-cat-lovers.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-british-shorthair-growth-chart-week-by-week-development-with-real-photos.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-golden-vs-silver-british-shorthair-colors-patterns-and-how-to-choose-the-perfect-kitten.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-best-cat-breeds-for-first-time-owners-british-shorthair-british-longhair.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-microchip-for-cats-a-decision-people-regret-only-when-it-s-too-late.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-british-shorthair-one-of-the-calmest-cat-breeds-backed-by-science.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-male-vs-female-british-shorthair-which-is-better.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-raising-the-purrfect-companion-socializing-golden-and-silver-british-kittens-the-right-way.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-british-shorthair-vs-scottish-fold-what-s-the-difference.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "url": "https://kosttts.github.io/lovebritishcat-demo/article-why-are-golden-british-shorthair-cats-so-popular.html",
+      "error": "Cannot read properties of undefined (reading 'get')"
+    }
+  ],
+  "limitations": [
+    "Checks publicly rendered content; carousel items not present in the original DOM may require manual navigation.",
+    "Wix contact submission and blog comments are external services, not replicated."
+  ]
+}
